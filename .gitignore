@@ -1,0 +1,5 @@
+/.env.local
+/.next
+/MONGODB_SETUP.md
+/MONGODB_WINDOWS_SETUP.md
+/node_modules
